@@ -19,6 +19,7 @@ faiss_*/
 *faiss*index*/
 *.faiss
 *.pkl
+*.png
 
 # Local databases / checkpoints
 *.db
